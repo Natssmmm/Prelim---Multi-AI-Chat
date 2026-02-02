@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "613172827238",
+    "project_id": "my-multi-ai-project",
+    "storage_bucket": "my-multi-ai-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613172827238:android:1a5ad345344f7cc2f649a7",
+        "android_client_info": {
+          "package_name": "MultiAI.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_2QgqVqIijl6Mq3iGD_zswzmhH8z3Pog"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613172827238:android:8f355101db1f52f6f649a7",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_2QgqVqIijl6Mq3iGD_zswzmhH8z3Pog"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
